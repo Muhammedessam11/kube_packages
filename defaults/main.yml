@@ -1,0 +1,3 @@
+---
+# default Kubernetes package version (apt package name uses format: 1.28.0-00)
+k8s_version: "1.28.0-00"

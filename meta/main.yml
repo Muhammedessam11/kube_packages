@@ -1,0 +1,13 @@
+---
+galaxy_info:
+  author: Muhammad Essam
+  role_name: kube_packages
+  description: Install Kubernetes packages (kubeadm, kubelet, kubectl) on Ubuntu
+  license: MIT
+  min_ansible_version: 2.9
+  platforms:
+    - name: Ubuntu
+      versions:
+        - focal
+        - jammy
+dependencies: []
